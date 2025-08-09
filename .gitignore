@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+.env
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+ENV/
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/
+.eggs/
+.agents/
