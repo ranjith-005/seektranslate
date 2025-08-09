@@ -1,4 +1,5 @@
 import gradio as gr
+import os
 from dotenv import load_dotenv
 from agents.translator import translate_to_python
 from agents.executor import execute_python_code
@@ -46,7 +47,4 @@ with gr.Blocks(title="Chinese to Python AI Assistant") as demo:
         outputs=[python_output, result_output, explanation_output]
     )
 
-# Optional: test in terminal
-# print(agent_pipeline("打印“你好世界”"))
-
-demo.launch()
+demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
