@@ -47,4 +47,4 @@ with gr.Blocks(title="Chinese to Python AI Assistant") as demo:
         outputs=[python_output, result_output, explanation_output]
     )
 
-demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
+demo.launch(server_name="0.0.0.0", server_port=7860)
